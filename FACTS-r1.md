@@ -1,3 +1,14 @@
+# FIX LOG — 4 Dec ~01:30 WITA (fix agent, per koordinator; tap dap 01:19 "Gas, proses D1 sampai submit kalau gate lolos")
+# - ALSO 21 Sri Lanka: PIXEL-VERIFIED 465 (crop-zoom entry.png 4x: "rises to 465; 366 missing" jelas terbaca) — evaluator "455" adalah salah baca, TIDAK diubah. Sumber DMC 3 Des 10:00 tetap.
+# - ALSO 22 Mackay: M5.2 → M5.3, sumber GFZ → GA. GA awal 5.2 lalu revisi ke 5.3 (event ga2026xwubpf, 12:21 AEST, depth 5 km, offshore near Seaforth / Lindeman & Smith islands; largest in area in 10 years — ABC/GA via search 4 Des).
+# - Panel 15: body DIPISAH jadi 2 kalimat ("No breakthrough in Abu Dhabi. Separately, Putin meets Witkoff and Kushner for 5 hours.") — Abu Dhabi dan pertemuan Moskow kini dua peristiwa terpisah, bukan satu. (Dipersingkat agar muat 2 baris panel — versi panjang terpotong saat render pertama.)
+# - Panel 13 Haiti: angka 2.500 TERVERIFIKASI (AP: Bukele "recently deployed some 2,500 troops to Haiti"; France 24: "At the end of October, El Salvador sent 2,500 military personnel") — tapi 2.500 adalah TOTAL deployment sejak akhir Okt, bukan jumlah yang ikut push Carrefour; body ditulis ulang agar scopenya benar + sumber DAILY SUMMARY → AP · FRANCE 24.
+# - Panel 7 Bitcoin: TIDAK diubah — atribusi "NSA and Cloudflare warnings" TERVERIFIKASI kata-per-kata dari headline CoinDesk 3 Des ("Bitcoin price hits two-year low as NSA, Cloudflare warnings stoke crypto security fears"). Nuansa: NSA/CISA/White House joint statement bilang tidak ada "immediate and widespread threat"; tidak ada bukti jaringan Bitcoin compromised (CoinDesk).
+# - Panel 10 UN Lebanon: body DIURUT ULANG (toll dulu, "reasonable grounds" kemudian) agar angka 3,798+ tidak berdampingan dengan frasa "reasonable grounds" — mencegah salah baca "3,798 reasonable". Fakta tidak berubah.
+# - Panel 5 Houthi: "second tower strike in 9 days" TERVERIFIKASI, TIDAK diubah — 24 Nov tower financial district 11 hurt; 3 Des Olaya tower debris 4 hurt (24 Nov → 3 Des = 9 hari; Reuters/AFP via search 4 Des).
+# - Panel 14 Epstein: TIDAK diubah (benar, terverifikasi 6+ sumber).
+# - main.py TIDAK disentuh (stdlib-only tetap).
+#
 # FACTS — D1 "Dense Accurate Broadsheet" (ni30, r1-broadsheet)
 # Every headline / number printed on entry.png, with its source.
 # Research base: NEWS-RESEARCH-REFRESH.md + COMPETITIVE-INTEL-REFRESH.md
@@ -46,6 +57,9 @@
    Olaya tower 2 Dec 22:59 UTC (3 Dec 01:59 Riyadh), 4 hurt (2 Saudi, 2
    Egyptian); 1 cruise missile intercepted; 2nd strike on a Riyadh
    commercial tower in 9 days. Source: Reuters. CONFIRMED.
+   FIX 4 Dec: prior strike verified — 24 Nov tower in the financial
+   district, 11 hurt (Reuters/AFP); 3 Dec Olaya tower debris, 4 hurt
+   (2 Saudi, 2 Egyptian). 24 Nov → 3 Dec = 9 days. Text unchanged.
 6. HUANG — "Huang: 'I did not see clearly enough'". Nvidia CEO Jensen Huang
    testifies to Senate Banking Committee 3 Dec 10:00 ET (15:00 UTC): denies
    lying ("It was not a lie…"), admits advanced chips reached China,
@@ -56,6 +70,12 @@
    ~$52,000–52,033 (Coinbase low $52,033.31, 09:00 UTC), lowest since
    5 Aug 2024; ETH/XRP -10%. Trigger: NSA/CISA/White House advisory 2 Dec
    on post-quantum migration. Source: CoinDesk. CONFIRMED.
+   FIX 4 Dec: attribution VERIFIED verbatim — CoinDesk 3 Dec headline:
+   "Bitcoin (BTC) price hits two-year low as NSA, Cloudflare warnings
+   stoke crypto security fears". Nuance (same CoinDesk piece): the joint
+   NSA/CISA/White House statement said no "immediate and widespread
+   threat"; Cloudflare CEO Prince flagged RSA/ECC; no public evidence
+   the Bitcoin network was compromised. Panel text unchanged.
 8. DENMARK–FRANCE — "Denmark signs up to French nuclear pact". PM Frederiksen
    + Pres. Macron sign declaration of intent / forward-deterrence cooperation
    in Paris 3 Dec; ~12 European allies in; no nukes on Danish soil; France
@@ -69,6 +89,10 @@
     reactions 2 Dec): reasonable grounds Israel AND Hezbollah committed war
     crimes; 3,798+ dead (incl. 247+ children), 11,781 hurt, 23,000 homes
     destroyed, ~300,000 displaced. Source: OHCHR · HRW. OFFICIAL.
+    FIX 4 Dec: panel body reordered (toll first: "3,798+ dead, 23,000 homes
+    lost; UN report finds reasonable grounds on both sides") so the number
+    no longer sits next to "reasonable grounds" — prevents the "3,798
+    reasonable" misread. Facts unchanged.
 11. NEPAL — "Nepal declares 3,915 flood missing dead". NDRRMA, Thu 3 Dec:
     3,915 missing since the 26 Aug glacial floods declared dead (3,292 Nepali
     + 623 foreigners, 19 countries); toll rises to 5,366 (from 1,451
@@ -81,8 +105,11 @@
 13. HAITI — "Haiti push to retake Carrefour". 3 Dec 02:38 UTC: Haitian police
     and army join Salvadoran soldiers to reclaim Carrefour, held by gangs
     for 3 years; ~2,500 Salvadoran troops in Haiti since late Oct.
-    Verified live 4 Dec ~01:00 WITA (dailysummaryof timeline + topwar.ru).
-    Source: DAILY SUMMARY. REPORTED.
+    FIX 4 Dec: 2,500 VERIFIED by AP ("recently deployed some 2,500 troops
+    to Haiti") + France 24 ("At the end of October, El Salvador sent 2,500
+    military personnel to Haiti"); source upgraded DAILY SUMMARY → AP ·
+    FRANCE 24. Panel body reworded so 2,500 is scoped as the total
+    deployment since late Oct, not the size of the Carrefour push itself.
 14. EPSTEIN — "Epstein files bill II heads to Trump's desk". Survivors could
     sue the Justice Dept. over the files law. House 419–4 · H.R. 185 ·
     Roll Call 333 (1 Dec); Senate voice vote 2 Dec; on Trump's desk.
@@ -96,6 +123,11 @@
     not yet been found" — Ushakov); envoys on to Dublin. NO prisoner-swap
     claim (the swap quote is from the 10–11 Nov round). Source: BBC ·
     Reuters. CONFIRMED.
+    FIX 4 Dec: panel body split into two sentences ("No breakthrough in
+    Abu Dhabi. Separately, Putin meets Witkoff and Kushner for 5 hours.")
+    — Abu Dhabi talks and the Moscow meeting are now two separate events,
+    not one merged event. (Shortened to fit the panel's 2 lines — the
+    longer first draft was truncated by the renderer.)
 
 ## ALSO 16–33 (all 3 Dec 2026)
 16. Syria navy chief killed in Saudi exercise; 4 dead, 7 hurt — Reuters.
@@ -106,7 +138,14 @@
 20. Gukesh must win Game 8; Sindarov leads 4.5–2.5 — Chess.com (Game 8,
     3 Dec 14:00 GMT, Gukesh White; Game 7 drawn in 48 moves, 2 Dec).
 21. Sri Lanka flood toll rises to 465; 366 missing — DMC (3 Dec 10:00 update).
-22. M5.2 quake shakes Mackay, Queensland — GFZ (3 Dec 12:21 local, offshore).
+    FIX 4 Dec: PIXEL-VERIFIED 465 via 4x crop-zoom of entry.png ("rises to
+    465; 366 missing" clearly legible) — evaluator "455" was a misread.
+    Text unchanged.
+22. M5.3 quake shakes Mackay, Queensland — GA (3 Dec 12:21 local, offshore).
+    FIX 4 Dec: M5.2 → M5.3, GFZ → GA. Geoscience Australia initially 5.2,
+    revised to 5.3 (event ga2026xwubpf, 12:21 AEST, depth 5 km, offshore
+    near Seaforth / Lindeman & Smith islands; largest in the area in 10
+    years — ABC/GA).
 23. California storm eases after days of heavy rain — Yahoo (no rainfall
     figure printed — the "10.3 in" number is disputed).
 24. Pope condemns West Bank church fires — Al Jazeera.
