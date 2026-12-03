@@ -1,3 +1,7 @@
+# FIX LOG — 4 Dec ~01:35 WITA (fix agent #2, micro-fix; tap dap 01:19 "Gas, proses D1 sampai submit kalau gate lolos")
+# - Panel 13 Haiti: kalimat kedua jadi "2,500 Salvadoran troops sent since Oct." — kata benda ditambahkan (angka 2.500 tetap: total deployment El Salvador sejak akhir Okt, AP + France 24). Kalimat pertama dipersingkat jadi "Haitian forces join Salvadorans in push." AGAR MUAT 2 BARIS — versi literal ("...to retake Carrefour. 2,500 Salvadoran troops sent since Oct.") terpotong jadi 3 baris di fit() dan "Oct." hilang; fakta tidak berubah (headline panel tetap "Haiti push to retake Carrefour"). Render 8pt, 2 baris, crop-zoom 6x terverifikasi lengkap.
+# - Panel 7 Bitcoin: "quantum fears" → "crypto security fears" — body jadi "Lowest since August 2024 as NSA, Cloudflare warnings stoke crypto security fears." sesuai headline CoinDesk 3 Des kata-per-kata ("...stoke crypto security fears"). Headline panel TIDAK diubah ("Bitcoin falls 11% to ~$52,000"). Render 7pt (sama seperti sebelumnya), 2 baris, crop-zoom 6x terverifikasi lengkap.
+# - Panel 11 Nepal: PIXEL-VERIFIED 5,366 (crop-zoom 6x body: "the toll rises to 5,366." — digit 6 jelas, bukan 9) — evaluator "5,396" adalah salah baca, TIDAK diubah, tidak ada perbaikan spacing/ukuran yang diperlukan. Angka tetap AP·BBC.
 # FIX LOG — 4 Dec ~01:30 WITA (fix agent, per koordinator; tap dap 01:19 "Gas, proses D1 sampai submit kalau gate lolos")
 # - ALSO 21 Sri Lanka: PIXEL-VERIFIED 465 (crop-zoom entry.png 4x: "rises to 465; 366 missing" jelas terbaca) — evaluator "455" adalah salah baca, TIDAK diubah. Sumber DMC 3 Des 10:00 tetap.
 # - ALSO 22 Mackay: M5.2 → M5.3, sumber GFZ → GA. GA awal 5.2 lalu revisi ke 5.3 (event ga2026xwubpf, 12:21 AEST, depth 5 km, offshore near Seaforth / Lindeman & Smith islands; largest in area in 10 years — ABC/GA via search 4 Des).
@@ -75,7 +79,9 @@
    stoke crypto security fears". Nuance (same CoinDesk piece): the joint
    NSA/CISA/White House statement said no "immediate and widespread
    threat"; Cloudflare CEO Prince flagged RSA/ECC; no public evidence
-   the Bitcoin network was compromised. Panel text unchanged.
+   the Bitcoin network was compromised. FIX 4 Dec ~01:35: panel body
+   changed "quantum fears" → "crypto security fears" to match the
+   verified CoinDesk headline verbatim; headline unchanged.
 8. DENMARK–FRANCE — "Denmark signs up to French nuclear pact". PM Frederiksen
    + Pres. Macron sign declaration of intent / forward-deterrence cooperation
    in Paris 3 Dec; ~12 European allies in; no nukes on Danish soil; France
@@ -98,6 +104,9 @@
     + 623 foreigners, 19 countries); toll rises to 5,366 (from 1,451
     confirmed). Verified live 4 Dec ~01:00 WITA: AP via weather.com,
     BBC, Reuters. Source: AP · BBC. CONFIRMED.
+    FIX 4 Dec ~01:35: PIXEL-VERIFIED 5,366 via 6x crop-zoom of the new
+    entry.png ("the toll rises to 5,366." — digit 6 clearly legible, not
+    9); evaluator "5,396" was a misread. Text unchanged.
 12. HORMUZ — "Tanker hits mine in Hormuz — 5th this week". Tanker explodes
     and burns in eastern Strait of Hormuz 3 Dec (IRGC); 5th ship claimed
     mined this week; Brent ~$95.33 Wed, ~$93.60 Thu morning. Source:
@@ -110,6 +119,10 @@
     military personnel to Haiti"); source upgraded DAILY SUMMARY → AP ·
     FRANCE 24. Panel body reworded so 2,500 is scoped as the total
     deployment since late Oct, not the size of the Carrefour push itself.
+    FIX 4 Dec ~01:35: second sentence now "2,500 Salvadoran troops sent
+    since Oct." (noun added); first sentence shortened to "Haitian forces
+    join Salvadorans in push." so the body still fits 2 lines — facts
+    unchanged, headline unchanged.
 14. EPSTEIN — "Epstein files bill II heads to Trump's desk". Survivors could
     sue the Justice Dept. over the files law. House 419–4 · H.R. 185 ·
     Roll Call 333 (1 Dec); Senate voice vote 2 Dec; on Trump's desk.
