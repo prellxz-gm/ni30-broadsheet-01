@@ -1,0 +1,139 @@
+# FACTS — D1 "Dense Accurate Broadsheet" (ni30, r1-broadsheet)
+# Every headline / number printed on entry.png, with its source.
+# Research base: NEWS-RESEARCH-REFRESH.md + COMPETITIVE-INTEL-REFRESH.md
+# (~/workspace/makefun/news-image-20261203/) + live web checks 4 Dec ~01:00 WITA.
+# All dates are the day the event happened or was first reported (3 Dec 2026)
+# unless the panel itself says otherwise (DATE CHECK reframes the 1–2 Dec items).
+
+## Masthead / strips
+- "Thursday 3 December 2026" — competition day.
+- IN NUMBERS: 224 (Mauritania, disputed — BBC); 24 (Ukraine 2 Dec toll, Kyiv 10 —
+  Ukraine Interior Ministry via AP); 2.05°C (November above pre-industrial —
+  Copernicus, attributed, NO "first month past 2°C" claim); 20:14 UTC (Europa
+  Clipper flyby, NASA); -11% Bitcoin to ~$52,000, lowest since Aug 2024
+  (CoinDesk); $95 Brent after 5th Hormuz mine strike (Reuters).
+- Timeline: OVERNIGHT Kim's train leaves Tianjin (Reuters, Wed night);
+  MORNING drone hits Kyiv Oasis mall (AP); MIDDAY Nepal declares 3,915 dead
+  (NDRRMA, Thu); AFTERNOON Huang testifies 15:00 UTC (USA Today live);
+  EVENING Denmark signs French pact (Reuters/Élysée, 3 Dec Paris);
+  TONIGHT Clipper 20:14 UTC (NASA).
+
+## Heroes
+1. MAURITANIA — "Boat toll put at 224 off Mauritania". Boat carrying 395
+   capsized off Mauritania (1 Dec); Senegalese official tells the BBC 224
+   feared dead, 171 survived; IOM has confirmed only 4 — toll disputed.
+   Source: BBC. Badge REPORTED. (Framing "toll disputed" per rank-1 style;
+   NOT excluded to DATE CHECK.)
+2. KYIV — "Kyiv counts its dead: 24". 2 Dec toll = 24 across Ukraine (Kyiv 10,
+   Kharkiv 6, Zaporizhzhia 4; 90+ hurt — Ukraine Interior Ministry, AP).
+   NEW 3 Dec: drone hits Oasis mall, Obolon, Kyiv — 4 killed in the mall
+   (+1 elsewhere in Kyiv = 5 in Kyiv 3 Dec), 23–29 hurt. NEVER "24 dead in
+   Kyiv", NEVER "8 dead", NEVER "25". Source: AP. Badge CONFIRMED.
+3. KIM — "Kim heads home by train". First state visit to China in 44 years
+   (first since Kim Il Sung, 1982), 1–3 Dec; Tianjin tour 3 Dec, train left
+   Tianjin Wed night; China MFA confirms visit "had concluded". Border
+   crossing Dandong–Sinuiju NOT confirmed — not claimed. No deal announced.
+   Source: Reuters · KCNA. Badge CONFIRMED.
+
+## Small panels 4–15
+4. CLIPPER — "Europa Clipper flies by Earth tonight". Closest approach
+   3 Dec 20:14 UTC (~3,200 km up, west of Africa), NASA's largest spacecraft,
+   gravity assist to Jupiter, arrival Apr 2030. STATUS AT BUILD (pre-flyby):
+   "FLIES BY TONIGHT · 20:14 UTC" — scheduled, NOT claimed successful.
+   Patch point: CLIPPER_STATUS in render.py — coordinator patches after
+   04:14 WITA 4 Dec once NASA confirms. Source: NASA. Badge DUE.
+5. RIYADH — "Houthi debris hits Riyadh tower; 4 hurt". Debris fell on an
+   Olaya tower 2 Dec 22:59 UTC (3 Dec 01:59 Riyadh), 4 hurt (2 Saudi, 2
+   Egyptian); 1 cruise missile intercepted; 2nd strike on a Riyadh
+   commercial tower in 9 days. Source: Reuters. CONFIRMED.
+6. HUANG — "Huang: 'I did not see clearly enough'". Nvidia CEO Jensen Huang
+   testifies to Senate Banking Committee 3 Dec 10:00 ET (15:00 UTC): denies
+   lying ("It was not a lie…"), admits advanced chips reached China,
+   "I did not see clearly enough, until recently, Nvidia's place in
+   geopolitics". First public testimony since resigning 12 Nov / reinstated
+   11 days later. Source: USA Today live · Reuters. CONFIRMED.
+7. BITCOIN — "Bitcoin falls 11% to ~$52,000". -11% since midnight UTC to
+   ~$52,000–52,033 (Coinbase low $52,033.31, 09:00 UTC), lowest since
+   5 Aug 2024; ETH/XRP -10%. Trigger: NSA/CISA/White House advisory 2 Dec
+   on post-quantum migration. Source: CoinDesk. CONFIRMED.
+8. DENMARK–FRANCE — "Denmark signs up to French nuclear pact". PM Frederiksen
+   + Pres. Macron sign declaration of intent / forward-deterrence cooperation
+   in Paris 3 Dec; ~12 European allies in; no nukes on Danish soil; France
+   keeps full control of any use. Source: Reuters · Élysée. CONFIRMED.
+9. KIM KEON HEE — "Ex-first lady's 5-year term upheld". South Korea Supreme
+   Court upholds 5-year term (luxury gifts for favours) 3 Dec; + 4-year term
+   (19 Nov, Deutsch Motors/Unification Church) = 9 years total; fine
+   24.4m won. Falls on the 2nd anniversary of Yoon's martial-law declaration
+   (3 Dec 2024). Source: Reuters · AP. CONFIRMED.
+10. UN LEBANON — "UN: war crimes in Lebanon, both sides". OHCHR report (1 Dec;
+    reactions 2 Dec): reasonable grounds Israel AND Hezbollah committed war
+    crimes; 3,798+ dead (incl. 247+ children), 11,781 hurt, 23,000 homes
+    destroyed, ~300,000 displaced. Source: OHCHR · HRW. OFFICIAL.
+11. NEPAL — "Nepal declares 3,915 flood missing dead". NDRRMA, Thu 3 Dec:
+    3,915 missing since the 26 Aug glacial floods declared dead (3,292 Nepali
+    + 623 foreigners, 19 countries); toll rises to 5,366 (from 1,451
+    confirmed). Verified live 4 Dec ~01:00 WITA: AP via weather.com,
+    BBC, Reuters. Source: AP · BBC. CONFIRMED.
+12. HORMUZ — "Tanker hits mine in Hormuz — 5th this week". Tanker explodes
+    and burns in eastern Strait of Hormuz 3 Dec (IRGC); 5th ship claimed
+    mined this week; Brent ~$95.33 Wed, ~$93.60 Thu morning. Source:
+    Reuters. CONFIRMED.
+13. HAITI — "Haiti push to retake Carrefour". 3 Dec 02:38 UTC: Haitian police
+    and army join Salvadoran soldiers to reclaim Carrefour, held by gangs
+    for 3 years; ~2,500 Salvadoran troops in Haiti since late Oct.
+    Verified live 4 Dec ~01:00 WITA (dailysummaryof timeline + topwar.ru).
+    Source: DAILY SUMMARY. REPORTED.
+14. EPSTEIN — "Epstein files bill II heads to Trump's desk". Survivors could
+    sue the Justice Dept. over the files law. House 419–4 · H.R. 185 ·
+    Roll Call 333 (1 Dec); Senate voice vote 2 Dec; on Trump's desk.
+    419–4 verified: WSJ, CNN, AP, USA Today, Jayapal house.gov, House Clerk
+    Roll Call 333. "410–4" appears NOWHERE (it is a 2020 anti-lynching vote)
+    — the number is printed WITH its citation, per intel §4c option (i).
+    Source: WSJ · CNN. CONFIRMED.
+15. ABU DHABI — "Abu Dhabi talks end with no breakthrough". Trilateral
+    Russia–Ukraine–US talks (1–2 Dec) end with no breakthrough; Putin meets
+    Witkoff–Kushner 5 hours in the Kremlin night of 2 Dec ("Compromises have
+    not yet been found" — Ushakov); envoys on to Dublin. NO prisoner-swap
+    claim (the swap quote is from the 10–11 Nov round). Source: BBC ·
+    Reuters. CONFIRMED.
+
+## ALSO 16–33 (all 3 Dec 2026)
+16. Syria navy chief killed in Saudi exercise; 4 dead, 7 hurt — Reuters.
+17. Eisenkot back on track as 6 Bennett lawmakers defect — Reuters.
+18. Hasina defers return home; "any day by Dec 31" — TBS (claim, audio
+    unverified per Reuters).
+19. EU unveils economic security strategy — fDi Intelligence.
+20. Gukesh must win Game 8; Sindarov leads 4.5–2.5 — Chess.com (Game 8,
+    3 Dec 14:00 GMT, Gukesh White; Game 7 drawn in 48 moves, 2 Dec).
+21. Sri Lanka flood toll rises to 465; 366 missing — DMC (3 Dec 10:00 update).
+22. M5.2 quake shakes Mackay, Queensland — GFZ (3 Dec 12:21 local, offshore).
+23. California storm eases after days of heavy rain — Yahoo (no rainfall
+    figure printed — the "10.3 in" number is disputed).
+24. Pope condemns West Bank church fires — Al Jazeera.
+25. 122 bodies found in Cape Town police probe — day digest (swarms.news).
+26. US air chaos: regulator finds fault, seeks $10.1bn — day digest.
+27. UK Parliament bars smart glasses for blind MPs — day digest.
+28. Tribunal rejects Argentina bid on Falklands oil — day digest.
+29. Gazprom raises gas shipments to Europe — day digest.
+30. Dow rises for a 7th straight day — day digest.
+31. Haaland's 178th City goal passes Brook — day digest.
+32. NASA astronaut call closes tonight — day digest.
+33. Day of Persons with Disabilities marked — UN (3 Dec is the annual day).
+
+## DATE CHECK (reframe, not just exclusion)
+- Kyiv struck 2 Dec — toll counted today (24). Mauritania boat sank 1 Dec —
+  toll disputed today. Epstein bill: House 1 Dec, Senate 2 Dec — lands on
+  Trump's desk today. Abu Dhabi talks ended 2 Dec — envoys flew to Moscow
+  today.
+- NOT 3 Dec at all: Michael Caine died 1 Dec; Warren Buffett died 1 Dec;
+  Nigeria bandit attack 30 Nov–1 Dec. (Per C's verified DATE CHECK.)
+
+## Deliberately NOT printed
+- "24 dead in Kyiv" / "8 dead" / "25" (Ukraine toll) — false/unverified.
+- "15 years" (Kim visit) — false; correct is 44 years / since 1982.
+- "November first month past 2°C" — not claimed; Copernicus 2.05°C
+  attributed as a monthly anomaly.
+- Clipper "success" — not claimed before 20:14 UTC; status is patchable.
+- Abu Dhabi "prisoner swap agreed" — November recycling, not December.
+- Kerch bridge "3 Dec" strike, Odesa ships, $1.5tn Trump budget, UN $2.8bn
+  Horn appeal — unverified / single weak source (see research refresh).
