@@ -9,10 +9,11 @@ Design: cream broadsheet, giant serif masthead, 3 hero panels, 12 small
 panels, small world map with numbered pins, ALSO 16-33, DATE CHECK that
 REFRAMES off-date stories (rank-1 style), IN NUMBERS strip, timeline strip.
 
-PATCH NOTE (coordinator): the Europa Clipper flyby happens 20:14 UTC 3 Dec
-= 04:14 WITA 4 Dec, AFTER this build. The panel status line is the single
-constant CLIPPER_STATUS below; patch it (and only it) once NASA confirms
-the flyby, then re-render. Nothing else in this file claims a result.
+PATCH NOTE (OPT1, 5 Dec 06:15 WITA): NASA confirmed the flyby — CLIPPER_STATUS
+below now reads COMPLETED. Panel 4, IN NUMBERS, timeline and map caption
+updated to past tense. Hero 2 reframed to lead with the Kyiv mall strike.
+Panel 10 is now India delimitation; the Lebanon war-crimes story moved to
+ALSO 33. ALSO 32 is the Jordan rollover (2 US soldiers, non-combat).
 """
 
 import hashlib
@@ -23,9 +24,12 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = Path(__file__).resolve().parent
 
 # ---------------------------------------------------------------- constants
-# PATCH AFTER 04:14 WITA 4 DEC (once NASA confirms the flyby):
-# e.g. "COMPLETED FLYBY · 20:14 UTC · ~3,200 KM UP"
-CLIPPER_STATUS = "FLIES BY TONIGHT · 20:14 UTC"
+# CONFIRMED 5 Dec 06:15 WITA (NASA): flyby completed 3 Dec 20:14 UTC,
+# 3,228 km up, all 9 instruments active. Status string kept here as the
+# patch record; the rendered panel-4 source line is a shortened form
+# ("COMPLETED 20:14 UTC — NASA") because the full string is 215px at 7pt
+# and the source slot is 145px wide — the old line already clipped at "— NA".
+CLIPPER_STATUS = "COMPLETED FLYBY · 20:14 UTC · 3,228 KM UP"
 
 W, H = 1024, 1024
 PAPER = (246, 240, 221)
@@ -280,8 +284,8 @@ HEROES = [
     ("1 · AFRICA · MAURITANIA — TOLL DISPUTED", "Boat toll put at 224 off Mauritania",
      "A boat carrying 395 capsized off Mauritania; 224 are feared dead, 171 survived, a Senegalese official tells the BBC.",
      "BBC", "REPORTED", "boat"),
-    ("2 · EUROPE · UKRAINE — WAR", "Kyiv counts its dead: 24",
-     "Struck 2 Dec — today Kyiv counts the dead: 24 across Ukraine, 10 in Kyiv. Then a drone hits the Oasis mall: 4 killed.",
+    ("2 · EUROPE · UKRAINE — WAR", "Drone hits Kyiv mall: 4 killed",
+     "Third straight daylight raid: a drone hits Kyiv's Oasis mall, 4 killed, 23–29 hurt. A day earlier, 24 were killed across Ukraine.",
      "AP · UKRAINE INTERIOR MIN.", "CONFIRMED", "kyiv"),
     ("3 · EAST ASIA · CHINA — DIPLOMACY", "Kim heads home by train",
      "First state visit to China in 44 years ends in Tianjin — the first since Kim Il Sung in 1982. No deal announced.",
@@ -289,14 +293,14 @@ HEROES = [
 ]
 
 PANELS = [
-    ("4 · SPACE — SCIENCE", "Europa Clipper flies by Earth tonight",
-     "NASA's largest craft slingshots past ~3,200 km up, west of Africa.",
-     "STATUS: " + CLIPPER_STATUS + " — NASA", "DUE", "clipper"),
+    ("4 · SPACE — SCIENCE", "Europa Clipper completes Earth flyby",
+     "NASA's 6,000 kg craft passes 3,228 km up; all 9 instruments active, bound for Jupiter 2030.",
+     "COMPLETED 20:14 UTC — NASA", "CONFIRMED", "clipper"),
     ("5 · MIDDLE EAST · SAUDI ARABIA", "Houthi debris hits Riyadh tower; 4 hurt",
      "Debris fell on an Olaya tower at 01:59, the second tower strike in 9 days.",
      "REUTERS", "CONFIRMED", "riyadh"),
     ("6 · N. AMERICA · U.S. — TECH", "Huang: 'I did not see clearly enough'",
-     "Nvidia's chief testifies to the Senate on China chip smuggling; he denies lying.",
+     "Under oath: \"I do believe computers are being smuggled with our chips in it.\"",
      "USA TODAY · REUTERS", "CONFIRMED", "huang"),
     ("7 · MARKETS — CRYPTO", "Bitcoin falls 11% to ~$52,000",
      "Lowest since August 2024 as NSA, Cloudflare warnings stoke crypto security fears.",
@@ -307,9 +311,9 @@ PANELS = [
     ("9 · EAST ASIA · S. KOREA — JUSTICE", "Ex-first lady's 5-year term upheld",
      "Top court upholds Kim Keon Hee's 5 years for gifts for favours — 9 years in all.",
      "REUTERS · AP", "CONFIRMED", "kimkeonhee"),
-    ("10 · MIDDLE EAST · LEBANON — LAW", "UN: war crimes in Lebanon, both sides",
-     "3,798+ dead, 23,000 homes lost; UN report finds reasonable grounds on both sides.",
-     "OHCHR · HRW", "OFFICIAL", "un"),
+    ("10 · ASIA — INDIA — POLITICS", "India votes to expand parliament to 850 seats",
+     "Rajya Sabha passes bills 177–65; Lok Sabha 543 → 850, 33% reserved for women.",
+     "JAGRAN JOSH · DAILY JAGRAN", "CONFIRMED", "kimkeonhee"),
     ("11 · S. ASIA · NEPAL — DISASTER", "Nepal declares 3,915 flood missing dead",
      "Missing since the August glacial floods are declared dead; the toll rises to 5,366.",
      "AP · BBC", "CONFIRMED", "nepal"),
@@ -331,7 +335,7 @@ NUMBERS = [
     ("224", "FEARED DEAD · BOAT OFF MAURITANIA — TOLL DISPUTED"),
     ("24", "DEAD ACROSS UKRAINE IN 2 DEC STRIKES — KYIV 10"),
     ("2.05°C", "NOVEMBER ABOVE PRE-INDUSTRIAL — COPERNICUS"),
-    ("20:14 UTC", "EUROPA CLIPPER FLIES BY EARTH TONIGHT"),
+    ("20:14 UTC", "EUROPA CLIPPER COMPLETES EARTH FLYBY"),
     ("-11%", "BITCOIN TO ~$52,000 — LOWEST SINCE 2024"),
     ("$95", "BRENT AFTER 5TH HORMUZ MINE STRIKE"),
 ]
@@ -342,7 +346,7 @@ TIMELINE = [
     ("MIDDAY", "Nepal declares 3,915 dead"),
     ("AFTERNOON", "Huang testifies, 15:00 UTC"),
     ("EVENING", "Denmark signs French pact"),
-    ("TONIGHT", "Clipper flies by, 20:14 UTC"),
+    ("TONIGHT", "Clipper completes flyby, 20:14 UTC"),
 ]
 
 ALSO = [
@@ -362,8 +366,8 @@ ALSO = [
     ("29", "Gazprom raises gas shipments to Europe", ""),
     ("30", "Dow rises for a 7th straight day", ""),
     ("31", "Haaland's 178th City goal passes Brook", ""),
-    ("32", "NASA astronaut call closes tonight", ""),
-    ("33", "Day of Persons with Disabilities marked", "UN"),
+    ("32", "Two US soldiers killed in Jordan rollover", "US ARMY"),
+    ("33", "UN: Israel likely committed war crimes in Lebanon", "OHCHR"),
 ]
 
 # lon/lat polygons for the small world map (rough, recognisable at 300px)
@@ -541,6 +545,12 @@ def build():
     d.polygon([(sx, sy - 7), (sx + 2, sy - 2), (sx + 7, sy), (sx + 2, sy + 2),
                (sx, sy + 7), (sx - 2, sy + 2), (sx - 7, sy), (sx - 2, sy - 2)],
               fill=GOLD, outline=INK)
+    # Label offsets (dx, dy) vs the default (px+9, py-4): PARIS (7) collided
+    # with KYIV (2) and SEOUL (8) with BEIJING (3) at 7pt — both moved
+    # below their pins, PARIS also left so it clears pin 9's circle.
+    # BEIJING (3) itself was half-covered by pin 8's circle, so it moves
+    # above its pin instead.
+    LABEL_OFF = {"7": (-32, 12), "8": (0, 12), "3": (0, -12)}
     for num, lat, lon, lab in PINS:
         px, py = lonlat(lon, lat)
         d.ellipse([px - 7, py - 7, px + 7, py + 7], fill=RED, outline=(255, 255, 255))
@@ -548,8 +558,9 @@ def build():
         tw = fnt.getlength(num)
         d.text((px - tw / 2, py - 5), num, font=fnt, fill=(255, 255, 255))
         if lab:
-            d.text((px + 9, py - 4), lab, font=font(SANS_B, 7), fill=INK)
-    d.text((map_x, my1 + 4), "Clipper flies by west of Africa, 20:14 UTC — gold star.",
+            dx, dy = LABEL_OFF.get(num, (0, 0))
+            d.text((px + 9 + dx, py - 4 + dy), lab, font=font(SANS_B, 7), fill=INK)
+    d.text((map_x, my1 + 4), "Clipper flew by west of Africa, 20:14 UTC — gold star.",
            font=font(SANS_I, 9) if False else font(SERIF_I, 9), fill=MUTED)
     y += 166
     d.line([MX, y, W - MX, y], fill=RULE, width=2)

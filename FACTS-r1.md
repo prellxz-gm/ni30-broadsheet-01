@@ -1,3 +1,12 @@
+# FIX LOG — 5 Dec ~06:30 WITA (OPT1 builder, approach A: refine incumbent D1; fact-check verdicts 06:15 WITA, 3 Dec UTC only)
+# - HERO 2 REFRAMED to lead with the fresh 3 Dec story: "Drone hits Kyiv mall: 4 killed" — deck "Third straight daylight raid: a drone hits Kyiv's Oasis mall, 4 killed, 23–29 hurt. A day earlier, 24 were killed across Ukraine." (AP · Ukraine Interior Ministry; M1 research). NOT "5 killed / 31 hurt" (Rank 1 family wording, unverified in our research). WHY IT MATTERS strip unchanged.
+# - Panel 4 CLIPPER CONFIRMED: NASA confirmed 3 Dec 20:14 UTC, 3,228 km up, spacecraft in good shape, all 9 instruments active, on track for Europa 2030 (NASA blog + AP). Headline "Europa Clipper completes Earth flyby"; body shortened to fit 2 lines at 7pt: "NASA's 6,000 kg craft passes 3,228 km up; all 9 instruments active, bound for Jupiter 2030." ("west of Africa" dropped from body — map caption carries it.) CLIPPER_STATUS constant = "COMPLETED FLYBY · 20:14 UTC · 3,228 KM UP"; rendered source line shortened to "COMPLETED 20:14 UTC — NASA" because the full string is 215px at 7pt vs the 145px source slot — the OLD line already clipped at "— NA" (spilled into panel 5). Badge DUE → CONFIRMED (data field; small panels don't render badges). IN NUMBERS label → "EUROPA CLIPPER COMPLETES EARTH FLYBY"; timeline TONIGHT → "Clipper completes flyby, 20:14 UTC"; map caption → "Clipper flew by west of Africa, 20:14 UTC — gold star."
+# - Panel 6 HUANG: body now the under-oath admission, verbatim quote: 'Under oath: "I do believe computers are being smuggled with our chips in it."' (Le Monde, Senate Banking Committee 3 Dec 15:00 UTC; also "I did not see clearly enough"). "He concedes" dropped from the intro so the quote fits 2 lines at 8pt in full — the longer "Under oath, he concedes: ..." version truncated "in it." at the 7pt floor. Headline unchanged.
+# - Panel 10 INDIA (replaces UN Lebanon): kicker "10 · ASIA — INDIA — POLITICS" (number kept 10 to stay consistent 4–15). Headline "India votes to expand parliament to 850 seats". Body (fit-shortened, 2 lines at 7pt): "Rajya Sabha passes bills 177–65; Lok Sabha 543 → 850, 33% reserved for women." Full facts: Rajya Sabha passed 3 Dec 177–65 (Constitution 132nd Amendment + Delimitation Second + UT Laws Amendment Second bills); Lok Sabha passed 1 Dec 363–166; ceiling 543 → 850, assemblies to 650, 33% women's reservation after fresh delimitation; needs ratification by ≥ half of state legislatures + presidential assent. Source JAGRAN JOSH · DAILY JAGRAN. Scene reuses the kimkeonhee parliament-like building (same scene as panel 9 — no new scene kind invented). Lebanon war-crimes story moved to ALSO 33 (condensed).
+# - ALSO 32: "Two US soldiers killed in Jordan rollover — US ARMY" (U.S. Army Central: 3 Dec, singular non-tactical vehicle accident in Jordan, single-vehicle rollover, NOT combat, under investigation, names withheld — NO names printed). Replaces "NASA astronaut call closes tonight".
+# - ALSO 33: "UN: Israel likely committed war crimes in Lebanon — OHCHR" (condensed from old panel 10: 3,798+ dead, 23,000 homes lost; UN report finds reasonable grounds on both sides). Replaces "Day of Persons with Disabilities marked".
+# - MAP PINS: label offsets added (LABEL_OFF) — PARIS below-left of pin 7, SEOUL below pin 8, BEIJING above pin 3 (its label was half-covered by pin 8's circle). All six labels now legible; verified by 3x crop. Pre-existing, NOT fixed (out of scope, pin positions untouched): pin 2/15 circles overlap each other; pin 14's circle sits on the RIYADH label.
+# - main.py NOT touched (stdlib-only tetap). Story count still 33 (swaps only, no adds).
 # FIX LOG — 4 Dec ~01:35 WITA (fix agent #2, micro-fix; tap dap 01:19 "Gas, proses D1 sampai submit kalau gate lolos")
 # - Panel 13 Haiti: kalimat kedua jadi "2,500 Salvadoran troops sent since Oct." — kata benda ditambahkan (angka 2.500 tetap: total deployment El Salvador sejak akhir Okt, AP + France 24). Kalimat pertama dipersingkat jadi "Haitian forces join Salvadorans in push." AGAR MUAT 2 BARIS — versi literal ("...to retake Carrefour. 2,500 Salvadoran troops sent since Oct.") terpotong jadi 3 baris di fit() dan "Oct." hilang; fakta tidak berubah (headline panel tetap "Haiti push to retake Carrefour"). Render 8pt, 2 baris, crop-zoom 6x terverifikasi lengkap.
 # - Panel 7 Bitcoin: "quantum fears" → "crypto security fears" — body jadi "Lowest since August 2024 as NSA, Cloudflare warnings stoke crypto security fears." sesuai headline CoinDesk 3 Des kata-per-kata ("...stoke crypto security fears"). Headline panel TIDAK diubah ("Bitcoin falls 11% to ~$52,000"). Render 7pt (sama seperti sebelumnya), 2 baris, crop-zoom 6x terverifikasi lengkap.
@@ -25,13 +34,13 @@
 - IN NUMBERS: 224 (Mauritania, disputed — BBC); 24 (Ukraine 2 Dec toll, Kyiv 10 —
   Ukraine Interior Ministry via AP); 2.05°C (November above pre-industrial —
   Copernicus, attributed, NO "first month past 2°C" claim); 20:14 UTC (Europa
-  Clipper flyby, NASA); -11% Bitcoin to ~$52,000, lowest since Aug 2024
+  Clipper COMPLETES Earth flyby — NASA confirmed 5 Dec, see panel 4); -11% Bitcoin to ~$52,000, lowest since Aug 2024
   (CoinDesk); $95 Brent after 5th Hormuz mine strike (Reuters).
 - Timeline: OVERNIGHT Kim's train leaves Tianjin (Reuters, Wed night);
   MORNING drone hits Kyiv Oasis mall (AP); MIDDAY Nepal declares 3,915 dead
   (NDRRMA, Thu); AFTERNOON Huang testifies 15:00 UTC (USA Today live);
   EVENING Denmark signs French pact (Reuters/Élysée, 3 Dec Paris);
-  TONIGHT Clipper 20:14 UTC (NASA).
+  TONIGHT Clipper completes flyby, 20:14 UTC (NASA, confirmed).
 
 ## Heroes
 1. MAURITANIA — "Boat toll put at 224 off Mauritania". Boat carrying 395
@@ -39,11 +48,16 @@
    feared dead, 171 survived; IOM has confirmed only 4 — toll disputed.
    Source: BBC. Badge REPORTED. (Framing "toll disputed" per rank-1 style;
    NOT excluded to DATE CHECK.)
-2. KYIV — "Kyiv counts its dead: 24". 2 Dec toll = 24 across Ukraine (Kyiv 10,
+2. KYIV — "Drone hits Kyiv mall: 4 killed". 3 Dec morning: Russian drone hits
+   the Oasis mall, Obolon, Kyiv — 4 killed at the mall (+1 elsewhere in Kyiv
+   = 5 in Kyiv 3 Dec), 23–29 hurt; third straight day of daylight raids.
+   Context, second sentence: 2 Dec toll = 24 across Ukraine (Kyiv 10,
    Kharkiv 6, Zaporizhzhia 4; 90+ hurt — Ukraine Interior Ministry, AP).
-   NEW 3 Dec: drone hits Oasis mall, Obolon, Kyiv — 4 killed in the mall
-   (+1 elsewhere in Kyiv = 5 in Kyiv 3 Dec), 23–29 hurt. NEVER "24 dead in
-   Kyiv", NEVER "8 dead", NEVER "25". Source: AP. Badge CONFIRMED.
+   NEVER "24 dead in Kyiv", NEVER "8 dead", NEVER "25", NEVER "5 killed at
+   the mall" / "31 hurt" (Rank 1 family wording, not verified in our
+   research). Source: AP · UKRAINE INTERIOR MIN. Badge CONFIRMED.
+   OPT1 5 Dec: reframed from "Kyiv counts its dead: 24" (which led with
+   Wednesday's toll) to lead with the mall strike, per Top 1/2/3/10 audit.
 3. KIM — "Kim heads home by train". First state visit to China in 44 years
    (first since Kim Il Sung, 1982), 1–3 Dec; Tianjin tour 3 Dec, train left
    Tianjin Wed night; China MFA confirms visit "had concluded". Border
@@ -51,12 +65,15 @@
    Source: Reuters · KCNA. Badge CONFIRMED.
 
 ## Small panels 4–15
-4. CLIPPER — "Europa Clipper flies by Earth tonight". Closest approach
-   3 Dec 20:14 UTC (~3,200 km up, west of Africa), NASA's largest spacecraft,
-   gravity assist to Jupiter, arrival Apr 2030. STATUS AT BUILD (pre-flyby):
-   "FLIES BY TONIGHT · 20:14 UTC" — scheduled, NOT claimed successful.
-   Patch point: CLIPPER_STATUS in render.py — coordinator patches after
-   04:14 WITA 4 Dec once NASA confirms. Source: NASA. Badge DUE.
+4. CLIPPER — "Europa Clipper completes Earth flyby". Closest approach
+   3 Dec 20:14 UTC, 3,228 km up, west of Africa; NASA's 6,000 kg craft,
+   gravity assist to Jupiter, arrival 2030; all 9 science instruments
+   active for calibration; spacecraft in good shape, operating normally.
+   CONFIRMED 5 Dec 06:15 WITA (NASA blog + AP) — status now COMPLETED,
+   not scheduled. Source: NASA. Badge CONFIRMED (was DUE).
+   OPT1 5 Dec: headline/body/numbers/timeline/map-caption all past tense;
+   body fit-shortened (see fix log); rendered source line shortened
+   (full CLIPPER_STATUS string cannot fit the 145px slot).
 5. RIYADH — "Houthi debris hits Riyadh tower; 4 hurt". Debris fell on an
    Olaya tower 2 Dec 22:59 UTC (3 Dec 01:59 Riyadh), 4 hurt (2 Saudi, 2
    Egyptian); 1 cruise missile intercepted; 2nd strike on a Riyadh
@@ -70,6 +87,9 @@
    "I did not see clearly enough, until recently, Nvidia's place in
    geopolitics". First public testimony since resigning 12 Nov / reinstated
    11 days later. Source: USA Today live · Reuters. CONFIRMED.
+   OPT1 5 Dec: body now the under-oath admission (Le Monde): 'Under oath:
+   "I do believe computers are being smuggled with our chips in it."'
+   — reversing earlier denials. Headline unchanged.
 7. BITCOIN — "Bitcoin falls 11% to ~$52,000". -11% since midnight UTC to
    ~$52,000–52,033 (Coinbase low $52,033.31, 09:00 UTC), lowest since
    5 Aug 2024; ETH/XRP -10%. Trigger: NSA/CISA/White House advisory 2 Dec
@@ -91,14 +111,15 @@
    (19 Nov, Deutsch Motors/Unification Church) = 9 years total; fine
    24.4m won. Falls on the 2nd anniversary of Yoon's martial-law declaration
    (3 Dec 2024). Source: Reuters · AP. CONFIRMED.
-10. UN LEBANON — "UN: war crimes in Lebanon, both sides". OHCHR report (1 Dec;
-    reactions 2 Dec): reasonable grounds Israel AND Hezbollah committed war
-    crimes; 3,798+ dead (incl. 247+ children), 11,781 hurt, 23,000 homes
-    destroyed, ~300,000 displaced. Source: OHCHR · HRW. OFFICIAL.
-    FIX 4 Dec: panel body reordered (toll first: "3,798+ dead, 23,000 homes
-    lost; UN report finds reasonable grounds on both sides") so the number
-    no longer sits next to "reasonable grounds" — prevents the "3,798
-    reasonable" misread. Facts unchanged.
+10. INDIA DELIMITATION — "India votes to expand parliament to 850 seats".
+    Rajya Sabha passed 3 Dec, 177–65: Constitution (132nd Amendment) Bill +
+    Delimitation (Second) Bill + UT Laws (Amendment) Second Bill. Lok Sabha
+    passed 1 Dec (363–166). Effect: Lok Sabha ceiling 543 → 850 seats,
+    state assemblies up to 650, 33% women's reservation after fresh
+    delimitation; needs ratification by ≥ half of state legislatures +
+    presidential assent. Source: JAGRAN JOSH · DAILY JAGRAN. CONFIRMED.
+    OPT1 5 Dec: replaces the UN Lebanon panel (moved to ALSO 33, condensed).
+    Panel body is the fit-shortened form; full facts here.
 11. NEPAL — "Nepal declares 3,915 flood missing dead". NDRRMA, Thu 3 Dec:
     3,915 missing since the 26 Aug glacial floods declared dead (3,292 Nepali
     + 623 foreigners, 19 countries); toll rises to 5,366 (from 1,451
@@ -169,8 +190,17 @@
 29. Gazprom raises gas shipments to Europe — day digest.
 30. Dow rises for a 7th straight day — day digest.
 31. Haaland's 178th City goal passes Brook — day digest.
-32. NASA astronaut call closes tonight — day digest.
-33. Day of Persons with Disabilities marked — UN (3 Dec is the annual day).
+32. Two US soldiers killed in Jordan rollover — US ARMY (3 Dec; U.S. Army
+    Central: "On 3 December, two U.S. Army soldiers died in a singular,
+    non-tactical vehicle accident in Jordan." Single-vehicle rollover, NOT
+    combat, under investigation, names withheld — no names printed.
+    Sources: USA Today / Fox News. OPT1 5 Dec: replaces "NASA astronaut
+    call closes tonight".)
+33. UN: Israel likely committed war crimes in Lebanon — OHCHR (condensed from
+    old panel 10: OHCHR report, reasonable grounds Israel AND Hezbollah
+    committed war crimes; 3,798+ dead incl. 247+ children, 11,781 hurt,
+    23,000 homes destroyed, ~300,000 displaced. OPT1 5 Dec: replaces "Day
+    of Persons with Disabilities marked".)
 
 ## DATE CHECK (reframe, not just exclusion)
 - Kyiv struck 2 Dec — toll counted today (24). Mauritania boat sank 1 Dec —
@@ -185,7 +215,8 @@
 - "15 years" (Kim visit) — false; correct is 44 years / since 1982.
 - "November first month past 2°C" — not claimed; Copernicus 2.05°C
   attributed as a monthly anomaly.
-- Clipper "success" — not claimed before 20:14 UTC; status is patchable.
+- Clipper "success" — claimed ONLY after NASA confirmed it (OPT1 5 Dec);
+  before confirmation the status was patchable, never claimed early.
 - Abu Dhabi "prisoner swap agreed" — November recycling, not December.
 - Kerch bridge "3 Dec" strike, Odesa ships, $1.5tn Trump budget, UN $2.8bn
   Horn appeal — unverified / single weak source (see research refresh).
