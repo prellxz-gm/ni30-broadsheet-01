@@ -364,7 +364,7 @@ ALSO = [
     ("27", "UK Parliament bars smart glasses for blind MPs", ""),
     ("28", "Tribunal rejects Argentina bid on Falklands oil", ""),
     ("29", "Gazprom raises gas shipments to Europe", ""),
-    ("30", "Dow rises for a 7th straight day", ""),
+    ("30", "Dow falls 0.2%, ending 7-day win streak — AP", ""),
     ("31", "Haaland's 178th City goal passes Brook", ""),
     ("32", "Two US soldiers killed in Jordan rollover", "US ARMY"),
     ("33", "UN: Israel likely committed war crimes in Lebanon", "OHCHR"),
@@ -431,8 +431,8 @@ def build():
     # masthead
     d.text((MX, y), "Thursday 3 December 2026", font=font(SERIF_B, 56), fill=INK)
     y += 66
-    d.text((MX, y), "A disputed boat toll off Africa; Kyiv counts its dead — then a mall "
-                    "is hit; Kim heads home after 44 years.",
+    d.text((MX, y), "A disputed boat toll off Africa; a mall is hit in Kyiv; "
+                    "Kim heads home after 44 years.",
            font=font(SERIF_I, 15), fill=(60, 58, 48))
     y += 24
     d.line([MX, y, W - MX, y], fill=RULE, width=2)

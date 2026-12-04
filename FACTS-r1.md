@@ -188,7 +188,7 @@
 27. UK Parliament bars smart glasses for blind MPs — day digest.
 28. Tribunal rejects Argentina bid on Falklands oil — day digest.
 29. Gazprom raises gas shipments to Europe — day digest.
-30. Dow rises for a 7th straight day — day digest.
+30. Dow falls 0.2% to 51,156.87 on Thu 3 Dec, ending a seven-session winning streak (streak ran through Wed 2 Dec, close 51,257.32) — Motley Fool "Stock Market Today, Dec. 3"; AP closing data.
 31. Haaland's 178th City goal passes Brook — day digest.
 32. Two US soldiers killed in Jordan rollover — US ARMY (3 Dec; U.S. Army
     Central: "On 3 December, two U.S. Army soldiers died in a singular,
